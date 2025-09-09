@@ -2,9 +2,7 @@
 #define ENABLE_DATABASE
 
 #include <Arduino.h>
-#if defined(ESP32)
-  #include <WiFi.h>
-#endif
+#include <WiFi.h>
 #include <WiFiClientSecure.h>
 #include <FirebaseClient.h>
 #include <Adafruit_Sensor.h>
