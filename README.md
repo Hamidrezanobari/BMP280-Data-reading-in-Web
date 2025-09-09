@@ -46,10 +46,9 @@ We will interface the DHT11 sensor with ESP32 using Arduino IDE and upload senso
 - Jumper wires
 
 ### Software Requirements
-- Arduino IDE ([setup tutorial by Rui Santos](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/))
-- DHT11 library: `DHTNEW` for Arduino by RobTillaart ([link](https://github.com/RobTillaart/DHTNEW))
+- Arduino IDE 
 - WiFi library (usually installed by default)
-- Firebase ESP library: `Firebase Realtime Database Arduino Library for ESP32` by Mobizt ([link](https://github.com/mobizt/Firebase-ESP32))
+- Firebase ESP library: `Firebase Realtime Database Arduino Library for ESP32` by Mobizt 
 
 ### Backend Setup
 1. Create a Firebase project using your Google account.
