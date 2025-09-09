@@ -1,3 +1,6 @@
+/*
+  Created by Hamidreza
+  */
 #define ENABLE_USER_AUTH
 #define ENABLE_DATABASE
 
@@ -34,34 +37,34 @@ RealtimeDatabase Database;
 unsigned long lastSendTime = 0;
 const unsigned long sendInterval = 10000;
 
-// Variable to save USER UID
+// Creat variable to save USER UID
 String uid;
 
-// Variables to save database paths
+// Creat variables to save database paths
 String databasePath;
 String tempPath;
 String presPath;
 
-// BME280 sensor
+// BMP280 sensor
 Adafruit_BMP280 bmp; // I2C
 float temperature;
 float pressure;
 
-// Initialize BME280
-void initBME(){
+// Initialize BMP280
+void initBMP(){
   if (!bmp.begin(0x76)) {
-    Serial.println("Could not find a valid BME280 sensor, check wiring!");
+    Serial.println("Could not find a valid BMP280 sensor, check wiring!");
     while (1);
   }
-  Serial.println("BMP280 Initialized with success");
+  Serial.println("BMP280 successfully connected");
 }
 
 void setup(){
   Serial.begin(115200);
 
-  initBME();
+  initBMP();
 
-  // Connect to Wi-Fi
+  // Connection to Wi-Fi
   WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
   Serial.print("Connecting to Wi-Fi");
   while (WiFi.status() != WL_CONNECTED)    {
